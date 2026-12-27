@@ -1,9 +1,27 @@
 {
-    "name": "sample-obsidian-theme",
-    "version": "1.0.0",
+	"name": "preprint",
+	"version": "1.0.0",
+	"description": "Obsidian theme for notes that read like a LaTeX paper, on screen and in PDF.",
+	"keywords": [
+		"obsidian",
+		"obsidian-theme",
+		"pdf",
+		"typography",
+		"academic"
+	],
+	"author": "cerob (https://github.com/cerob)",
+	"license": "MIT",
+	"homepage": "https://github.com/cerob/preprint#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/cerob/preprint.git"
+	},
+	"bugs": "https://github.com/cerob/preprint/issues",
 	"scripts": {
-		"version": "node version-bump.mjs && git add manifest.json versions.json",
-		"lint": "stylelint \"**/*.css\""
+		"version": "node version-bump.mjs && git add manifest.json versions.json package-lock.json",
+		"release:tag": "VERSION=$(node -p \"require('./package.json').version\") && git tag -a \"$VERSION\" -m \"$VERSION\" && git push origin \"$VERSION\"",
+		"lint": "stylelint \"**/*.css\"",
+		"lint:fix": "npm run lint -- --fix"
 	},
 	"devDependencies": {
 		"stylelint": "^17.0.0",
