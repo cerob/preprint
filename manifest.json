@@ -1,7 +1,7 @@
 {
-	"name": "Sample Theme",
+	"name": "Preprint",
 	"version": "1.0.0",
-	"minAppVersion": "1.10.6",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md"
+	"minAppVersion": "1.13.4",
+	"author": "cerob",
+	"authorUrl": "https://github.com/cerob"
 }
