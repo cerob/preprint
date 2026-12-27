@@ -7,9 +7,11 @@
  * Usage: `$ npm run version`
  *
  * This script will automatically add a new entry to the versions.json file for
- * the current version of your theme.
+ * the current version of your theme, and sync the version in manifest.json and
+ * package-lock.json with package.json.
  */
 
+import { execSync } from "child_process";
 import { readFileSync, writeFileSync } from "fs";
 
 const targetVersion = process.env.npm_package_version;
@@ -24,3 +26,11 @@ writeFileSync("manifest.json", JSON.stringify(manifest, null, "\t"));
 let versions = JSON.parse(readFileSync("versions.json", "utf8"));
 versions[targetVersion] = minAppVersion;
 writeFileSync("versions.json", JSON.stringify(versions, null, "\t"));
+
+// sync package-lock.json with package.json, without touching node_modules
+execSync(
+	"npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
+	{
+		stdio: "inherit",
+	},
+);
