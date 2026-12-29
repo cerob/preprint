@@ -2,7 +2,7 @@
 
 Notes that read like a LaTeX paper, on screen and in PDF.
 
-![A note in Preprint](screenshots/screenshot.png)
+![A note in Preprint](screenshots/screenshot.webp)
 
 Preprint sets text in Computer Modern, the typeface LaTeX uses by default. Obsidian already uses the same design for equations, so text and maths finally match. It uses the heavier Book weight, because the usual one looks thin on screens.
 
@@ -10,7 +10,7 @@ Preprint sets text in Computer Modern, the typeface LaTeX uses by default. Obsid
 
 Use **Export to PDF** as usual. You get a centred title, page numbers and the wide margins of a paper. You can also turn on section numbers and a two-column layout. The theme sets its own page margins, so the Margin option in the export window has no effect.
 
-![Two pages of an exported PDF](screenshots/pdf.png)
+![Two pages of an exported PDF](screenshots/pdf.webp)
 
 ## Writing a paper
 
